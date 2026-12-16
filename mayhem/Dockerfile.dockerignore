@@ -1,0 +1,5 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git and submodules; only local build
+# output is dropped (build.sh recreates it).
+build/
+build-*/
+mayhem/build-*/

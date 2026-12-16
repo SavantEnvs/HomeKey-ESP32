@@ -1,0 +1,9 @@
+project: savantenvs/HomeKey-ESP32
+target: fuzz_pn532
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pn532/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pn532
+    libfuzzer: true
+    timeout: 5

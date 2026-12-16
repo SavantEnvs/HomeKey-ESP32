@@ -1,0 +1,1 @@
+{"mqttBroker":"10.0.0.2","mqttPort":1883,"mqttClientId":"hk","hassMqttDiscoveryEnabled":true,"lwtTopic":"status","mqttCustomStates":{"0":1,"1":2}}

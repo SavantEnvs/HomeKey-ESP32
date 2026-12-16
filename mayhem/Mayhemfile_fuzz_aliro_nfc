@@ -1,0 +1,9 @@
+project: savantenvs/HomeKey-ESP32
+target: fuzz_aliro_nfc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_aliro_nfc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_aliro_nfc
+    libfuzzer: true
+    timeout: 5
